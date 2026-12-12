@@ -9,9 +9,9 @@
     "scheme": "clearspend",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./icon.png",
+      "image": "./splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#1f4d3a"
+      "backgroundColor": "#11594b"
     },
     "ios": {
       "supportsTablet": true,
@@ -21,15 +21,17 @@
       "package": "com.clearspend.app",
       "versionCode": 1,
       "adaptiveIcon": {
-        "foregroundImage": "./icon.png",
-        "backgroundColor": "#1f4d3a"
+        "foregroundImage": "./adaptive-icon.png",
+        "backgroundColor": "#11594b"
       }
     },
     "web": {
       "bundler": "metro",
       "output": "static"
     },
-    "plugins": ["expo-secure-store"],
+    "plugins": [
+      "expo-secure-store"
+    ],
     "extra": {
       "eas": {
         "projectId": "49376b26-3cde-4c60-b8e8-e3cd4785157d"
