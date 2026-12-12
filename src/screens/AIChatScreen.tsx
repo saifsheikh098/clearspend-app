@@ -28,7 +28,7 @@ export default function AIChatScreen({ transactions }: any) {
       <ScrollView style={s.chat}>
         {msgs.map((m: any, i: number) => (
           <View key={i} style={[s.bubble, m.role === 'user' ? s.user : s.ai]}>
-            <Text style={{ color: m.role === 'user' ? '#fff' : '#0f172a' }}>{m.content}</Text>
+            <Text style={{ color: m.role === 'user' ? '#fff' : '#16211b' }}>{m.content}</Text>
           </View>
         ))}
         {loading && <Text>AI soch raha hai...</Text>}
@@ -44,13 +44,13 @@ export default function AIChatScreen({ transactions }: any) {
 }
 
 const s = StyleSheet.create({
-  wrap: { flex: 1, padding: 16, backgroundColor: '#f8fafc' },
-  title: { fontSize: 22, fontWeight: '800' },
+  wrap: { flex: 1, padding: 18, paddingBottom: 12, backgroundColor: '#f4f3ee' },
+  title: { fontSize: 22, fontWeight: '800', color: '#16211b', textAlign: 'center' },
   chat: { flex: 1, marginVertical: 12 },
-  bubble: { padding: 12, borderRadius: 14, marginBottom: 8, maxWidth: '85%' },
-  user: { backgroundColor: '#16a34a', alignSelf: 'flex-end' },
+  bubble: { padding: 12, borderRadius: 18, marginBottom: 8, maxWidth: '85%' },
+  user: { backgroundColor: '#1f4d3a', alignSelf: 'flex-end' },
   ai: { backgroundColor: '#fff', alignSelf: 'flex-start' },
   row: { flexDirection: 'row', gap: 8 },
-  input: { flex: 1, backgroundColor: '#fff', borderRadius: 12, padding: 12, borderWidth: 1, borderColor: '#e2e8f0' },
-  btn: { backgroundColor: '#16a34a', paddingHorizontal: 18, borderRadius: 12, justifyContent: 'center' }
+  input: { flex: 1, backgroundColor: '#fff', borderRadius: 12, padding: 12, borderWidth: 1, borderColor: '#e7e8e2' },
+  btn: { backgroundColor: '#1f4d3a', paddingHorizontal: 18, borderRadius: 12, justifyContent: 'center' }
 });
